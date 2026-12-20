@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #07070f;
+  --color-panel: #0f0f1c;
+  --color-panel2: #161628;
+  --color-line: #25253d;
+  --color-neon-blue: #22d3ee;
+  --color-neon-purple: #a855f7;
+  --color-neon-green: #39ff14;
+  --color-neon-pink: #f472b6;
+  --font-display: "Orbitron", "Segoe UI", system-ui, sans-serif;
+}
+
+html, body, #root { min-height: 100%; }
+body { color: #e5e7f0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+::selection { background: #a855f7; color: white; }
+
+.glow-blue { box-shadow: 0 0 0 1px rgba(34,211,238,.5), 0 0 24px rgba(34,211,238,.35); }
+.glow-purple { box-shadow: 0 0 0 1px rgba(168,85,247,.5), 0 0 24px rgba(168,85,247,.35); }
+.glow-green { box-shadow: 0 0 0 1px rgba(57,255,20,.5), 0 0 24px rgba(57,255,20,.3); }
+.text-glow { text-shadow: 0 0 12px rgba(34,211,238,.6); }
+.neon-gradient { background-image: linear-gradient(90deg, #22d3ee, #a855f7 50%, #39ff14); }
+.neon-text { background-image: linear-gradient(90deg, #22d3ee, #a855f7 55%, #39ff14); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(168,85,247,.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(168,85,247,.07) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+.scrollbar-thin::-webkit-scrollbar { height: 8px; width: 8px; }
+.scrollbar-thin::-webkit-scrollbar-thumb { background: #25253d; border-radius: 8px; }
+
+@keyframes floaty { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
+.animate-floaty { animation: floaty 4s ease-in-out infinite; }
+@keyframes fadeup { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: none } }
+.animate-fadeup { animation: fadeup .35s ease-out both; }
+
+.game-stage canvas { display: block; max-width: 100%; max-height: 100%; touch-action: none; outline: none; }
+.game-stage:fullscreen { background: #000; }

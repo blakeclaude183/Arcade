@@ -1,0 +1,257 @@
+[
+  {
+    "id": "neon-serpent",
+    "categories": [
+      "classic",
+      "arcade"
+    ],
+    "scoring": {
+      "order": "desc",
+      "label": "Score"
+    }
+  },
+  {
+    "id": "pulse-breaker",
+    "categories": [
+      "arcade",
+      "classic"
+    ],
+    "scoring": {
+      "order": "desc",
+      "label": "Score"
+    }
+  },
+  {
+    "id": "star-blaster",
+    "categories": [
+      "shooting",
+      "action"
+    ],
+    "scoring": {
+      "order": "desc",
+      "label": "Score"
+    }
+  },
+  {
+    "id": "rock-storm",
+    "categories": [
+      "shooting",
+      "arcade",
+      "classic"
+    ],
+    "scoring": {
+      "order": "desc",
+      "label": "Score"
+    }
+  },
+  {
+    "id": "neon-highway",
+    "categories": [
+      "racing",
+      "action"
+    ],
+    "scoring": {
+      "order": "desc",
+      "label": "Score"
+    }
+  },
+  {
+    "id": "orbit-dodge",
+    "categories": [
+      "action",
+      "casual"
+    ],
+    "scoring": {
+      "order": "desc",
+      "label": "Score"
+    }
+  },
+  {
+    "id": "gravity-flip",
+    "categories": [
+      "platformer",
+      "action"
+    ],
+    "scoring": {
+      "order": "desc",
+      "label": "Score"
+    }
+  },
+  {
+    "id": "sky-hopper",
+    "categories": [
+      "platformer",
+      "casual"
+    ],
+    "scoring": {
+      "order": "desc",
+      "label": "Score"
+    }
+  },
+  {
+    "id": "merge-grid",
+    "categories": [
+      "puzzle",
+      "brain"
+    ],
+    "scoring": {
+      "order": "desc",
+      "label": "Score"
+    }
+  },
+  {
+    "id": "light-grid",
+    "categories": [
+      "puzzle",
+      "brain"
+    ],
+    "scoring": {
+      "order": "desc",
+      "label": "Score"
+    }
+  },
+  {
+    "id": "mine-field",
+    "categories": [
+      "classic",
+      "puzzle",
+      "brain"
+    ],
+    "scoring": {
+      "order": "asc",
+      "label": "Time (s)"
+    }
+  },
+  {
+    "id": "reversi",
+    "categories": [
+      "strategy",
+      "classic"
+    ],
+    "scoring": {
+      "order": "desc",
+      "label": "Score"
+    }
+  },
+  {
+    "id": "four-glow",
+    "categories": [
+      "strategy",
+      "multiplayer"
+    ],
+    "scoring": {
+      "order": "desc",
+      "label": "Score"
+    }
+  },
+  {
+    "id": "pong-duel",
+    "categories": [
+      "multiplayer",
+      "sports",
+      "classic"
+    ],
+    "scoring": {
+      "order": "desc",
+      "label": "Score"
+    }
+  },
+  {
+    "id": "hoop-shot",
+    "categories": [
+      "sports",
+      "casual"
+    ],
+    "scoring": {
+      "order": "desc",
+      "label": "Score"
+    }
+  },
+  {
+    "id": "moon-lander",
+    "categories": [
+      "simulation",
+      "classic"
+    ],
+    "scoring": {
+      "order": "desc",
+      "label": "Score"
+    }
+  },
+  {
+    "id": "dark-maze",
+    "categories": [
+      "horror",
+      "adventure"
+    ],
+    "scoring": {
+      "order": "desc",
+      "label": "Score"
+    }
+  },
+  {
+    "id": "dungeon-dash",
+    "categories": [
+      "adventure",
+      "strategy"
+    ],
+    "scoring": {
+      "order": "desc",
+      "label": "Score"
+    }
+  },
+  {
+    "id": "memory-match",
+    "categories": [
+      "brain",
+      "casual"
+    ],
+    "scoring": {
+      "order": "desc",
+      "label": "Score"
+    }
+  },
+  {
+    "id": "pattern-echo",
+    "categories": [
+      "brain",
+      "classic"
+    ],
+    "scoring": {
+      "order": "desc",
+      "label": "Score"
+    }
+  },
+  {
+    "id": "quick-math",
+    "categories": [
+      "brain"
+    ],
+    "scoring": {
+      "order": "desc",
+      "label": "Score"
+    }
+  },
+  {
+    "id": "stack-tower",
+    "categories": [
+      "casual",
+      "arcade"
+    ],
+    "scoring": {
+      "order": "desc",
+      "label": "Score"
+    }
+  },
+  {
+    "id": "whack-glitch",
+    "categories": [
+      "casual",
+      "action"
+    ],
+    "scoring": {
+      "order": "desc",
+      "label": "Score"
+    }
+  }
+]

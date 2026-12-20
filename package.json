@@ -1,0 +1,31 @@
+{
+  "name": "neonplay-arcade",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:single": "SINGLE=1 VITE_MEMORY_ROUTER=1 vite build --outDir dist-single",
+    "preview": "vite preview",
+    "api": "cd server && npm install --no-audit --no-fund && GAMES_FILE=games.json npm run dev",
+    "games:export": "node server/scripts/export-games.mjs",
+    "start": "npm run build && cd server && GAMES_FILE=games.json STATIC_DIR=../dist npm start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.4",
+    "vite-plugin-singlefile": "^2.3.4"
+  },
+  "type": "module"
+}

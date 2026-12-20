@@ -9,6 +9,10 @@ npm run build          # static build in dist/ (HashRouter, deploy anywhere)
 npm run build:single   # one self-contained dist-single/index.html (MemoryRouter, used for the hosted preview)
 ```
 
+## Live site
+Every push to `main` deploys to GitHub Pages via `.github/workflows/pages.yml`: https://blakeclaude183.github.io/Arcade/
+(One-time setup: repo Settings → Pages → Source: GitHub Actions.) The static site runs accounts in guest mode; shared accounts need the server hosted.
+
 ## Adding a game
 1. Create `src/games/<id>.js` exporting `default function start(container, api)` that returns a cleanup function.
    Use `createGame(container, width, height)` from `engine.js` for a scaled canvas, input, loop, particles and sounds.
